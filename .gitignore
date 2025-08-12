@@ -1,0 +1,49 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions (Python)
+*.so
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Virtual environment directories
+venv/
+env/
+ENV/
+.venv/
+
+# IDE / editor configs
+.vscode/
+.idea/
+*.iml
+
+# Environment variable files (secrets)
+*.env
+.env.local
+.env.*.local
+
+# Application config (if any)
+instance/
+config.py
+
+# Databases (development)
+*.sqlite3
+*.sqlite
+*.db
+
+# Logs and test outputs
+*.log
+logs/
+.pytest_cache/
+htmlcov/
+.coverage
+
+# OS-specific files
+.DS_Store
+Thumbs.db
